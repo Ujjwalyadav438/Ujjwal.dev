@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ujjwal Yadav • Sunset Drive</title><link rel="stylesheet" href="style.css">
+</head><body>
+<canvas id="world" aria-label="Coastal driving route. Drive with arrow keys or WASD, hold the mouse to drive, or use the route menu."></canvas>
+<h1>Ujjwal <em>Yadav</em></h1>
+<img id="car" src="car.png" alt="Indigo sports car with UY plate" draggable="false">
+<div id="hud" inert>
+<header><button id="route">☰　Route</button><div id="track"></div><button id="reset" aria-label="Restart drive">↻</button></header>
+<div id="pole"><button id="flag"></button></div>
+<div id="hint" aria-live="polite"></div>
+<footer><button data-key="a" aria-label="Steer left">←</button><button data-key="d" aria-label="Steer right">→</button><span>WASD　 /　 ARROW KEYS　 /　 HOLD &amp; DRAG</span><button data-key="s" aria-label="Reverse">↓</button><button data-key="w" aria-label="Accelerate">↑</button></footer>
+</div>
+<dialog aria-labelledby="title"><div class="top"><small id="label"></small><button id="close" aria-label="Close">×</button></div><h2 id="title"></h2><div id="content"></div><button id="resume">Continue driving →</button></dialog>
+<script src="portfolio.js"></script><script src="drive.js"></script></body></html>
